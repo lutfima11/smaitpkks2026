@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPUEtv08WqZEeiRoi0cMj-216n-GveWPa3fCq-EnyR_kTw9JqZp8zeAUEMfwVFjDZm9LOdRlncDQfI_w6CnpXHlDPSsLtj8XiktLkl2j4FIg6Zv9uWS4-aZMR5hgmKdWmE2X45A3_wBXO_8F2qAvoxxqqudEDbzd-OwyuP3LjqEXXxdnGTxA6DeW1s40yu/s2111/logo_clean.png">
+<title>Survei Umpan Balik Warga Sekolah (A3)</title>
+<style>
+:root{--c:#14532d;--s:#f0fdf4;--line:#e5e7eb;--mut:#6b7280;--ink:#111827}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#f6f7f9;color:var(--ink)}
+header{background:#fff;border-top:4px solid var(--c);border-bottom:1px solid var(--line);padding:24px 16px;text-align:center}
+header div,main{max-width:720px;margin:auto}
+.logo{display:block;max-height:72px;max-width:220px;margin:0 auto 14px}
+h1{font-size:1.3rem;line-height:1.35;margin:0 0 6px;letter-spacing:-.01em}
+header div>div{color:var(--mut);font-size:.85rem}
+h2{font-size:.95rem;margin:0 0 12px}
+main{padding:20px 16px 40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 12px;box-shadow:0 1px 2px #0000000a;min-width:0}
+fieldset.card legend{float:left;width:100%;padding:0;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+fieldset.card legend+div{clear:both;padding-top:4px}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.opts label{position:relative;display:flex}
+.opts input{position:absolute;opacity:0}
+.opts span{width:100%;text-align:center;border:1px solid var(--line);border-radius:10px;padding:10px 4px;cursor:pointer;font-weight:600;transition:.15s}
+.opts span:hover{border-color:var(--c);background:var(--s)}
+.opts small{display:block;font-weight:400;font-size:.68rem;line-height:1.3;margin-top:2px;opacity:.75}
+.opts input:checked+span{background:var(--c);border-color:var(--c);color:#fff}
+.opts input:focus-visible+span{outline:3px solid #86efac}
+.miss{border-color:#dc2626;box-shadow:0 0 0 3px #fee2e2}
+input[type=text]{width:100%;border:1px solid #d1d5db;border-radius:10px;padding:12px;font:inherit}
+textarea{width:100%;min-height:96px;border:1px solid #d1d5db;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+textarea:focus{outline:2px solid var(--c);border-color:transparent}
+button,.btn{display:inline-block;border:1px solid var(--c);border-radius:10px;padding:11px 18px;font:600 .9rem/1.4 inherit;font-family:inherit;cursor:pointer;background:var(--c);color:#fff;text-decoration:none;margin:6px 6px 0 0}
+button:hover,.btn:hover{filter:brightness(1.12)}
+.wa{width:100%;text-align:center;padding:14px}
+.alt{background:#fff;color:var(--ink);border-color:#d1d5db}.alt:hover{filter:none;background:#f9fafb}
+.bar{position:sticky;top:0;background:#fffffff2;border-bottom:1px solid var(--line);z-index:9;padding:10px 16px;font-size:.78rem;color:var(--mut);display:flex;gap:12px;align-items:center;justify-content:center}
+progress{width:min(100%,520px);height:6px;border:0;border-radius:9px;overflow:hidden;background:var(--line);appearance:none}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--c)}
+progress::-moz-progress-bar{background:var(--c)}
+#progText{white-space:nowrap}
+.hide{display:none!important}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th,td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:center;vertical-align:top}
+th{background:#f9fafb;color:var(--mut);font-weight:600}td.l{text-align:left;min-width:220px}
+.scroll{overflow-x:auto}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.kpi div{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:.78rem;color:var(--mut)}
+.kpi b{display:block;font-size:1.4rem;line-height:1.4;color:var(--ink)}
+.meter{height:6px;background:var(--line);border-radius:9px;margin-top:4px;min-width:70px}
+.meter i{display:block;height:100%;background:var(--c);border-radius:9px}
+.mut{color:var(--mut);font-size:.82rem}
+@media print{.noprint,.bar{display:none!important}body{background:#fff}main{padding:0}header{border:0}.card{border:0;box-shadow:none;padding:8px 0}tr{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div><img class="logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPUEtv08WqZEeiRoi0cMj-216n-GveWPa3fCq-EnyR_kTw9JqZp8zeAUEMfwVFjDZm9LOdRlncDQfI_w6CnpXHlDPSsLtj8XiktLkl2j4FIg6Zv9uWS4-aZMR5hgmKdWmE2X45A3_wBXO_8F2qAvoxxqqudEDbzd-OwyuP3LjqEXXxdnGTxA6DeW1s40yu/s2111/logo_clean.png" alt="Logo sekolah" onerror="this.remove()"><h1 id="title">Instrumen Survei Umpan Balik Warga Sekolah</h1><div>Indikator A3 · Kepemimpinan Kepala Sekolah</div></div></header>
+
+<div id="formView">
+<div class="bar"><progress id="prog" max="10" value="0"></progress><span id="progText">0 dari 10 isian wajib</span></div>
+<main>
+<form id="f" novalidate>
+<div class="card" id="nameCard"><h2><label for="nama">Nama Lengkap</label></h2><input id="nama" type="text" maxlength="60" autocomplete="name" placeholder="Tulis nama Anda"></div>
+<div class="card" id="roleCard"><h2>Status Responden</h2>
+<div class="opts" style="grid-template-columns:repeat(3,1fr)">
+<label><input type="radio" name="role" value="Guru"><span>Guru</span></label>
+<label><input type="radio" name="role" value="Tenaga Kependidikan"><span>Tendik</span></label>
+<label><input type="radio" name="role" value="Murid"><span>Murid</span></label></div></div>
+<p class="mut">Pilih jawaban yang paling sesuai dengan pengalaman Anda. <b>Nama dan nomor WhatsApp Anda akan terlihat oleh penerima.</b></p>
+<div id="items"></div>
+<div class="card"><h2>Pertanyaan Terbuka (opsional)</h2>
+<p>1. Bagaimana sikap Kepala Sekolah saat menghadapi konflik, keluhan, atau situasi penuh tekanan di sekolah?</p>
+<textarea id="q1" maxlength="400"></textarea>
+<p>2. Apakah seluruh warga sekolah (termasuk murid dari berbagai agama, suku, dan budaya) merasa diperlakukan adil? Tuliskan contoh atau saran perbaikan Anda.</p>
+<textarea id="q2" maxlength="400"></textarea></div>
+<button type="submit" class="wa">Kirim via WhatsApp</button>
+</form>
+<div class="card hide" id="done"><h2>Satu langkah lagi</h2>
+<p>Tekan tombol di bawah, lalu tekan <b>Kirim</b> di WhatsApp. Jangan mengubah isi pesan.</p>
+<a class="btn wa" id="waLink" target="_blank" rel="noopener">Buka WhatsApp</a>
+<p class="mut">Jika WhatsApp tidak terbuka, salin pesan berikut dan kirim ke 081770618414.</p>
+<textarea id="msg" readonly></textarea><button class="alt" id="copy">Salin pesan</button> <button class="alt" id="back">Ubah jawaban</button></div>
+</main></div>
+
+<div id="rekapView" class="hide"><main>
+<div class="card noprint"><h2>Rekap &amp; Analisis</h2>
+<p class="mut">Salin pesan-pesan survei dari WhatsApp (boleh banyak sekaligus), tempel di sini, lalu tekan Analisis. Pesan ganda otomatis diabaikan. Data hanya diproses di perangkat ini dan tidak disimpan, jadi simpan file CSV atau PDF setelah selesai.</p>
+<textarea id="paste" style="min-height:160px"></textarea>
+<button id="run">Analisis</button><button class="alt" id="print">Cetak / PDF</button><button class="alt" id="csv">Unduh CSV</button></div>
+<div id="out"></div>
+</main></div>
+
+<script>
+const WA="6281770618414";
+const Q=["Kepala sekolah tetap tenang dan bijaksana saat menghadapi konflik atau situasi sulit.",
+"Kepala sekolah mampu mengelola tekanan kerja tanpa bersikap reaktif atau emosional.",
+"Kepala sekolah bersikap adil dan objektif saat memediasi permasalahan warga sekolah.",
+"Kepala sekolah terbuka menerima keluhan, kritik, maupun masukan dengan sikap santun.",
+"Kepala sekolah menghargai keberagaman latar belakang kondisi sosial, ekonomi, dan kemampuan murid.",
+"Kepala sekolah memperlakukan warga sekolah dari agama, suku, dan budaya berbeda secara setara tanpa diskriminasi.",
+"Kepala sekolah memfasilitasi dan mendukung kegiatan keagamaan serta ekspresi budaya secara inklusif.",
+"Kepala sekolah aktif membangun budaya saling menghargai dan toleransi di lingkungan sekolah."];
+const L=["Sangat Tidak Setuju","Tidak Setuju","Setuju","Sangat Setuju"];
+const ASPEK=[["Kematangan emosi dan pengelolaan konflik",[0,1,2,3]],["Penghargaan terhadap keberagaman",[4,5,6,7]]];
+const SARAN=["Sepakati prosedur penanganan konflik, termasuk jeda sebelum mengambil keputusan.",
+"Bagi tugas dan delegasikan agar beban kerja terkelola; lakukan refleksi rutin.",
+"Dengarkan semua pihak secara terpisah dan catat dasar keputusan mediasi.",
+"Sediakan kanal aspirasi (termasuk anonim) dan sampaikan tindak lanjutnya.",
+"Petakan kebutuhan murid dan pastikan program dapat diikuti semua kalangan.",
+"Tinjau aturan dan kebiasaan sekolah agar berlaku setara bagi semua.",
+"Susun kalender kegiatan yang memberi ruang bagi beragam ekspresi.",
+"Jalankan program budaya saling menghargai dan anti-perundungan secara berkala."];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct=a=>a.reduce((x,y)=>x+y,0)/(a.length*4)*100;
+const kat=p=>p>=86?"Sangat Baik":p>=76?"Baik":p>=56?"Cukup":"Perlu Perbaikan";
+const enc=o=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o))));
+const dec=s=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s),c=>c.charCodeAt(0))));
+
+$("items").innerHTML=Q.map((q,i)=>`<fieldset class="card" id="c${i}"><legend class="mut">Pernyataan ${i+1}</legend><div>${q}</div><div class="opts">${L.map((t,k)=>`<label><input type="radio" name="p${i}" value="${k+1}"><span>${k+1}<small>${t}</small></span></label>`).join("")}</div></fieldset>`).join("");
+
+const val=n=>document.querySelector(`input[name="${n}"]:checked`)?.value;
+$("f").addEventListener("input",e=>{
+ const n=[$("nama").value.trim(),val("role"),...Q.map((_,i)=>val("p"+i))].filter(Boolean).length;
+ $("prog").value=n;$("progText").textContent=n+" dari 10 isian wajib";
+ e.target.closest(".miss")?.classList.remove("miss");
+});
+const uid=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+$("f").addEventListener("submit",e=>{
+ e.preventDefault();
+ const miss=[];
+ if(!$("nama").value.trim())miss.push($("nameCard"));
+ if(!val("role"))miss.push($("roleCard"));
+ Q.forEach((_,i)=>{if(!val("p"+i))miss.push($("c"+i))});
+ if(miss.length){miss.forEach(m=>m.classList.add("miss"));miss[0].scrollIntoView({behavior:"smooth",block:"center"});return}
+ const s=Q.map((_,i)=>+val("p"+i)),d={id:uid,n:$("nama").value.trim(),r:val("role"),s,a:$("q1").value.trim(),b:$("q2").value.trim()};
+ const text=`*SURVEI UMPAN BALIK A3*\nNama: ${d.n}\nStatus: ${d.r}\nSkor (1-8): ${s.join(", ")}\nTotal: ${s.reduce((x,y)=>x+y)}/32 (${pct(s).toFixed(1)}%)\n\nJawaban 1: ${d.a||"-"}\nJawaban 2: ${d.b||"-"}\n\nKode rekap (jangan diubah):\n#A3:${enc(d)}#`;
+ $("msg").value=text;$("waLink").href=`https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
+ $("f").classList.add("hide");$("done").classList.remove("hide");scrollTo(0,0);
+});
+$("back").onclick=()=>{$("f").classList.remove("hide");$("done").classList.add("hide")};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("msg").value)}catch{$("msg").select();document.execCommand("copy")}$("copy").textContent="Tersalin"};
+
+let DATA=[];
+function parse(t){
+ const m=new Map();
+ for(const x of t.matchAll(/#A3:([A-Za-z0-9+\/=]+)#/g)){
+  try{const d=dec(x[1]);if(d.id&&Array.isArray(d.s)&&d.s.length===8&&d.s.every(v=>[1,2,3,4].includes(v)))m.set(d.id,d)}catch{}
+ }
+ return [...m.values()];
+}
+const meter=p=>`<div class="meter"><i style="width:${p}%"></i></div>`;
+function analyse(){
+ DATA=parse($("paste").value);
+ if(!DATA.length){$("out").innerHTML='<div class="card">Tidak ada kode rekap yang terbaca. Pastikan pesan disalin utuh.</div>';return}
+ const n=DATA.length,all=DATA.flatMap(d=>d.s),P=pct(all);
+ const item=Q.map((q,i)=>{const v=DATA.map(d=>d.s[i]);return{i,q,v,mean:v.reduce((a,b)=>a+b)/n,p:pct(v),agree:v.filter(x=>x>=3).length/n*100}});
+ const sorted=[...item].sort((a,b)=>b.p-a.p),top=sorted.slice(0,2),low=sorted.slice(-2).reverse();
+ const roles=["Guru","Tenaga Kependidikan","Murid"].map(r=>[r,DATA.filter(d=>d.r===r)]);
+ const asp=ASPEK.map(([nm,ix])=>[nm,pct(DATA.flatMap(d=>ix.map(i=>d.s[i]))),ix]);
+ const rp=roles.filter(x=>x[1].length).map(([r,a])=>[r,pct(a.flatMap(d=>d.s))]).sort((a,b)=>b[1]-a[1]);
+ const gap=rp.length>1?rp[0][1]-rp[rp.length-1][1]:0;
+ const answers=(k,h)=>{const a=DATA.filter(d=>d[k]);return `<div class="card"><h2>${h}</h2>${a.length?"<ul>"+a.map(d=>`<li><b>${esc(d.n||"-")} (${esc(d.r)}):</b> ${esc(d[k])}</li>`).join("")+"</ul>":'<p class="mut">Belum ada jawaban.</p>'}</div>`};
+ $("out").innerHTML=`
+<div class="card"><h2>Ringkasan</h2><div class="kpi"><div>Responden<b>${n}</b></div><div>Indeks A3<b>${P.toFixed(1)}%</b></div><div>Kategori<b>${kat(P)}</b></div>${roles.map(([r,a])=>`<div>${r}<b>${a.length}</b></div>`).join("")}</div></div>
+<div class="card"><h2>Capaian per Aspek</h2>${asp.map(([nm,p])=>`<p>${nm}: <b>${p.toFixed(1)}%</b> (${kat(p)})</p>${meter(p)}`).join("")}</div>
+<div class="card"><h2>Analisis per Butir</h2><div class="scroll"><table><tr><th>No</th><th>Pernyataan</th>${L.map((_,k)=>`<th>${k+1}</th>`).join("")}<th>Rata-rata</th><th>Setuju</th><th>Capaian</th></tr>${item.map(x=>`<tr><td>${x.i+1}</td><td class="l">${x.q}</td>${[1,2,3,4].map(k=>`<td>${x.v.filter(v=>v===k).length}</td>`).join("")}<td>${x.mean.toFixed(2)}</td><td>${x.agree.toFixed(0)}%</td><td>${x.p.toFixed(1)}%${meter(x.p)}</td></tr>`).join("")}</table></div></div>
+<div class="card"><h2>Daftar Responden</h2><div class="scroll"><table><tr><th>No</th><th>Nama</th><th>Status</th><th>Capaian</th></tr>${DATA.map((d,i)=>`<tr><td>${i+1}</td><td class="l">${esc(d.n||"-")}</td><td>${esc(d.r)}</td><td>${pct(d.s).toFixed(1)}%</td></tr>`).join("")}</table></div></div>
+<div class="card"><h2>Perbandingan Kelompok</h2><div class="scroll"><table><tr><th>Kelompok</th><th>n</th>${Q.map((_,i)=>`<th>B${i+1}</th>`).join("")}<th>Indeks</th></tr>${roles.filter(x=>x[1].length).map(([r,a])=>`<tr><td class="l">${r}</td><td>${a.length}</td>${Q.map((_,i)=>`<td>${(a.reduce((s,d)=>s+d.s[i],0)/a.length).toFixed(2)}</td>`).join("")}<td>${pct(a.flatMap(d=>d.s)).toFixed(1)}%</td></tr>`).join("")}</table></div></div>
+<div class="card"><h2>Interpretasi dan Rekomendasi</h2>
+<p>Indeks keseluruhan <b>${P.toFixed(1)}%</b> termasuk kategori <b>${kat(P)}</b>.${n<30?` Responden baru ${n} orang, sehingga hasil ini masih indikatif.`:""}${gap>=10?` Terdapat selisih ${gap.toFixed(1)} poin persen antara ${rp[0][0]} dan ${rp[rp.length-1][0]}; perlu ditelusuri lewat diskusi kelompok.`:""}</p>
+<p><b>Skor tertinggi:</b></p><ul>${top.map(x=>`<li>Butir ${x.i+1} (${x.p.toFixed(1)}%): ${x.q}</li>`).join("")}</ul>
+<p><b>Prioritas perbaikan (skor terendah):</b></p><ul>${low.map(x=>`<li>Butir ${x.i+1} (${x.p.toFixed(1)}%). ${SARAN[x.i]}</li>`).join("")}</ul>
+<p class="mut">Capaian = skor diperoleh ÷ skor maksimum × 100. Kategori: 86–100 Sangat Baik; 76–85,9 Baik; 56–75,9 Cukup; di bawah 56 Perlu Perbaikan. Sesuaikan jika sekolah memakai pedoman lain.</p></div>
+${answers("a","Sikap saat konflik dan tekanan")}${answers("b","Keadilan dan saran perbaikan")}`;
+}
+$("run").onclick=analyse;
+$("print").onclick=()=>print();
+$("csv").onclick=()=>{
+ analyse();if(!DATA.length)return;
+ const c=v=>{v=String(v);if(/^[=+\-@]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
+ const rows=[["Nama","Status",...Q.map((_,i)=>"B"+(i+1)),"Capaian %","Jawaban 1","Jawaban 2"],...DATA.map(d=>[d.n||"",d.r,...d.s,pct(d.s).toFixed(1),d.a||"",d.b||""])];
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+rows.map(r=>r.map(c).join(",")).join("\n")],{type:"text/csv"}));a.download="rekap-survei-A3.csv";a.click();
+};
+function route(){const r=location.hash==="#rekap";$("rekapView").classList.toggle("hide",!r);$("formView").classList.toggle("hide",r)}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
